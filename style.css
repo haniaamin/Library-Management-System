@@ -1,0 +1,67 @@
+body {
+  background-color: #f5f5f5;
+}
+
+.navbar-brand {
+  color: #4f46e5;
+}
+
+.search-box {
+  width: 240px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.search-box input {
+  border-radius: 8px;
+  border: 1px solid #999;
+  padding: 10px 12px;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.7);
+  border-color: #4f46e5;
+}
+
+.add-btn {
+  background-color: #4f46e5;
+  color: white;
+}
+.add-btn:hover {
+  background-color: #4338ca;
+  color: white;
+}
+.form-control:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.7);
+}
+.form-label {
+  color: rgb(55, 65, 81);
+  font-size: 14px;
+}
+
+.table th {
+  color: rgb(107, 114, 128);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.edit-btn , .delete-btn{
+  background-color: white;
+  border: none;
+}
+.edit-btn:hover, .delete-btn:hover{
+  background-color: white;
+  border: none;
+}
+.edit-btn {
+  color: #4f46e5;
+}
+.delete-btn {
+  color: #ef4444;
+}

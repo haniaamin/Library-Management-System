@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Management System</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <nav class="navbar bg-white mb-5 p-3 shadow-sm">
+      <div class="container d-flex">
+        <a class="navbar-brand fw-bold fs-4">Book Management</a>
+
+        <div class="search-box position-relative">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input
+            type="text"
+            class="form-control ps-5"
+            placeholder="Search books... "
+            id="searchInput"
+          />
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <form id="bookForm">
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label class="form-label fw-medium">ID*</label>
+            <input type="number" class="form-control" id="id"/>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-medium">Title*</label>
+            <input type="text" class="form-control" id="title" />
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label class="form-label fw-medium">Author*</label>
+            <input type="text" class="form-control" id="author" />
+          </div>
+          <div class="col-md-6">
+            <label class="form-label fw-medium">Pages</label>
+            <input type="number" class="form-control" id="pages" />
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label fw-medium">Description</label>
+          <textarea class="form-control" rows="3" id="description"></textarea>
+        </div>
+
+        <div class="position-relative mt-4 mb-5">
+          <button type="submit" class="btn add-btn px-5 py-2 d-block mx-auto" id="submit">
+            Add Book
+          </button>
+          <button type="button" class="btn btn-warning d-none px-5 py-2 d-block mx-auto" id="edit">
+            Edit Book
+          </button>
+          <button
+            type="reset"
+            class="btn clear-btn btn-danger px-4 py-2 position-absolute end-0 top-0"
+            id="clear"
+          >
+            Clear
+          </button>
+        </div>
+      </form>
+
+      
+
+  <div class="bg-white rounded-3 shadow-sm">
+
+    <h3 class="p-3 mb-0 fw-semibold border-bottom">Books List</h3>
+
+    <div class="table-responsive ">
+      <table class="table table-hover align-middle mb-0">
+        <thead class="table-light ">
+          <tr class="text-center text-uppercase small">
+            <th class="fw-medium">Book ID</th>
+            <th class="fw-medium">Title</th>
+            <th class="fw-medium">Author</th>
+            <th class="fw-medium">Pages</th>
+            <th class="fw-medium">Actions</th>
+          </tr>
+        </thead>
+
+        <tbody id="tableBody">
+          
+          
+          
+        </tbody>
+
+      </table>
+    </div>
+
+  </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
